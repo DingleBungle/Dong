@@ -20,7 +20,7 @@ I also work in digital analysis and reconnaissance. From footprinting and advers
 
 ## Approach
 
-I maintain an active role in infrastructure used by real users—designed, deployed, and managed entirely under my control.  
+I maintain an active role in infrastructure used by real users - designed, deployed, and managed entirely under my control.  
 I don’t rely on platforms I don’t understand. I don’t write code I can’t defend.  
 My systems are built to last quietly, scale precisely, and fail rarely.
 
